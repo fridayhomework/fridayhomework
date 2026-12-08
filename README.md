@@ -11,17 +11,14 @@ AI 시대에 빠르게 시제품을 만들어 검증하고, 실제 문제를 해
 - **AWS Certified Solutions Architect – Associate (SAA)**
 - **AWS Certified Cloud Practitioner (CLF)**
 
-<!-- Credly에서 받은 배지 이미지를 저장소(예: badges/)에 올린 뒤 아래 주석을 풀어 사용하세요 -->
-<!--
 <p align="left">
-  <a href="여기에_SAA_Credly_공유링크">
-    <img src="[./badges/aws-saa.png" width="110" alt="AWS Certified Solutions Architect - Associate](https://www.credly.com/badges/410a089d-1c0e-41aa-9efb-2a16adea48c5/public_url)" />
+  <a href="https://www.credly.com/badges/410a089d-1c0e-41aa-9efb-2a16adea48c5/public_url">
+    <img src="./aws-certified-solutions-architect-associate.png" width="110" alt="AWS Certified Solutions Architect - Associate" />
   </a>
-  <a href="여기에_CLF_Credly_공유링크">
-    <img src="[./badges/aws-clf.png" width="110" alt="AWS Certified Cloud Practitioner](https://www.credly.com/badges/0d53a4a3-c032-46a9-ae0a-6fe17e8715dd/public_url)" />
+  <a href="https://www.credly.com/badges/0d53a4a3-c032-46a9-ae0a-6fe17e8715dd/public_url">
+    <img src="./aws-certified-cloud-practitioner.png" width="110" alt="AWS Certified Cloud Practitioner" />
   </a>
 </p>
--->
 
 ---
 
