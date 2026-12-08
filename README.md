@@ -21,6 +21,7 @@ AI 시대에 빠르게 시제품을 만들어 검증하고, 실제 문제를 해
 ---
 
 ### 📚 Activities
+- **NHN 아카데미** — Java Classic 2 (2024년 7월 ~ 2024년 8월)
 - **SKALA(SK AI Leader Academy)** — AI 서비스 개발자 양성 과정 (2026년 7월 ~ 2026년 12월)
 
 ---
