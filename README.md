@@ -22,6 +22,11 @@ AI 시대에 빠르게 시제품을 만들어 검증하고, 실제 문제를 해
 
 ---
 
+### 📚 Activities
+- **SKALA(SK AI Leader Academy)** — AI 서비스 개발자 양성 과정 (2026년 7월 ~ 2026년 12월)
+
+---
+
 ### 🛠 Tech Stack
 - **Backend**: Java, Spring Boot, Python
 - **AI**: RAG, LangChain, LangGraph
